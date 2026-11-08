@@ -7,7 +7,7 @@ changes what the agent does next. It is built to run on any model behind an Open
 tool calling (so far tested end to end only against scripted servers; see Limits), so it can be used as a benchmark (compare models on the same 60 held-out tasks) and as a diagnostic
 (see which sentences a model invents and what they do), for example when a new model version comes out.
 
-It is the code of the paper "When Do Summaries Become Instructions? Unsupported Policy in LLM Agents' Self-Written Handoff Summaries" (arXiv: (ID to be added)). AI assistants helped write parts of the code, as stated in
+It is the code of the paper "When Do Summaries Become Instructions? Unsupported Policy in LLM Agents' Self-Written Handoff Summaries" (arXiv: 2611.06545). AI assistants helped write parts of the code, as stated in
 the paper's Acknowledgments.
 
 ## Test your own model
